@@ -1,2 +1,7 @@
 node_modules
 .env
+
+# Harness operacional: o .claude/ e versionado, menos o override pessoal
+# e o estado de runtime.
+.claude/settings.local.json
+.claude/*.lock

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(node_modules/**)",
+      "Edit(node_modules/**)",
+      "Read(dist/**)",
+      "Edit(dist/**)",
+      "Read(build/**)",
+      "Edit(build/**)"
+    ],
+    "ask": [
+      "Edit(docs/brain/raw/**)"
+    ]
+  }
+}
