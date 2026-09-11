@@ -1,5 +1,8 @@
 # CLI-Agent
 
+> **Última alteração** 2025-12-08 · **commit** `e666dff`
+> Conteúdo **não verificado** contra o código.
+
 CLI in Node/TypeScript to summarize, rewrite, and translate texts in Portuguese using the OpenAI Responses API. History lives in memory for the current session.
 
 ## Requirements

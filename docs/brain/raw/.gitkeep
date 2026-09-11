@@ -1,0 +1,2 @@
+# Mantem `raw/` no controle de versao enquanto ele estiver vazio.
+# Git nao versiona diretorio vazio. Remova este arquivo quando a primeira fonte entrar.
