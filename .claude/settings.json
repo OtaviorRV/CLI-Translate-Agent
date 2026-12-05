@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "ask": [
-      "Edit(docs/brain/raw/**)"
-    ]
-  }
-}
